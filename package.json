@@ -1,0 +1,22 @@
+{
+  "name": "test-dev-agent",
+  "version": "1.0.0",
+  "description": "Test project for development agent testing",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:unit": "jest tests/unit",
+    "test:integration": "jest tests/integration"
+  },
+  "keywords": ["testing", "jest", "node"],
+  "author": "Dev Agent",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
